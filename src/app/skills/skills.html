@@ -1,0 +1,20 @@
+<div class="flex min-h-fit justify-items-center mx-auto w-screen max-w-screen-xl px-4 py-4 my-12 sm:px-6 sm:py-24 md:flex md:justify-evenly md:gap-4 lg:px-4 lg:py-4">
+    <div class="grow">
+        <h1 class="mx-auto py-4 text-4xl max-w-screen-xl sm:px-6 lg:px-8">Techstacks</h1>
+        <div class="mx-auto my-4 flex flex-wrap h-16 max-w-screen-xl px-4 sm:px-6 lg:px-8">
+            @for(techStack of techstackList; track techStack){
+                <app-skill-card [skill]="techStack"/>  
+            }
+        </div>
+    </div>
+    <div class="h-auto min-h-[1em] w-px self-stretch bg-gradient-to-tr from-transparent via-neutral-500 to-transparent opacity-25 dark:via-neutral-400 grow-0">
+    </div>
+    <div class="grow">
+        <h1 class="mx-auto py-4 text-4xl max-w-screen-xl sm:px-6 lg:px-8">Skills</h1>
+        <div class="mx-auto my-4 flex flex-wrap h-16 max-w-screen-xl px-4 sm:px-6 lg:px-8">
+            @for(skill of skillsList; track skill){
+                <app-skill-card [skill]="skill"/>  
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,8 @@
+<div class="my-2 min-h-124">
+    <h1 class="mx-auto py-4 text-4xl max-w-screen-xl sm:px-6 lg:px-8">Projects</h1>
+    <div class="mx-auto my-4 flex h-auto max-w-screen-xl p-4 overflow-scroll sm:px-6 lg:px-8">
+    @for(card of blogCardList; track card){
+        <app-blog-cards  [blogCard] = "card" /> 
+    }
+    </div>
+</div>
